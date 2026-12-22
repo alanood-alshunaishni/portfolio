@@ -30,7 +30,7 @@ const en = {
     skills: [
       { group: "Languages", items: ["TypeScript", "JavaScript", "Java", "SQL", "HTML", "CSS"] },
       { group: "Front end", items: ["Next.js", "React", "Tailwind CSS", "RTL layouts"] },
-      { group: "Databases", items: ["SQLite", "Prisma ORM", "Database design"] },
+      { group: "Databases", items: ["PostgreSQL", "Supabase", "SQLite", "Prisma ORM", "Database design"] },
       { group: "AI / NLP", items: ["BERT", "SBERT", "DeBERTa", "LLM-based extraction"] },
     ],
   },
@@ -38,6 +38,20 @@ const en = {
   projects: {
     title: "Projects",
     items: [
+      {
+        name: "Zimam",
+        tag: "Personal project · 2026 · In progress",
+        description:
+          "A bilingual, mobile-first web app for event and wedding planners: crews and QR check-in, vendor deliveries, live late alerts, and per-event finances with automatic lateness deductions.",
+        highlights: [
+          "Wrote the requirements specification (93 functional requirements and the business rules)",
+          "Designed the UML models, the brand identity and every screen",
+          "Built it with AI-assisted development (Claude Code), with Supabase row-level security and 287 automated tests",
+        ],
+        stack: ["Next.js", "TypeScript", "Tailwind CSS", "Supabase", "PostgreSQL", "PWA", "Vitest"],
+        image: "/projects/zimam.jpg",
+        link: "",
+      },
       {
         name: "AccrediTrack",
         tag: "Co-op project · 2026",
@@ -133,7 +147,7 @@ const ar: typeof en = {
     skills: [
       { group: "لغات البرمجة", items: ["TypeScript", "JavaScript", "Java", "SQL", "HTML", "CSS"] },
       { group: "الواجهات الأمامية", items: ["Next.js", "React", "Tailwind CSS", "واجهات RTL"] },
-      { group: "قواعد البيانات", items: ["SQLite", "Prisma ORM", "تصميم قواعد البيانات"] },
+      { group: "قواعد البيانات", items: ["PostgreSQL", "Supabase", "SQLite", "Prisma ORM", "تصميم قواعد البيانات"] },
       { group: "الذكاء الاصطناعي", items: ["BERT", "SBERT", "DeBERTa", "الاستخراج بالنماذج اللغوية"] },
     ],
   },
@@ -141,6 +155,20 @@ const ar: typeof en = {
   projects: {
     title: "المشاريع",
     items: [
+      {
+        name: "Zimam",
+        tag: "مشروع شخصي · 2026 · قيد التطوير",
+        description:
+          "تطبيق ويب ثنائي اللغة مصمم للجوال لمنظّمي الفعاليات والأعراس: الطواقم وتسجيل الحضور بـ QR، وتسليمات الموردين، وتنبيهات التأخير المباشرة، ومالية كل فعالية مع خصومات التأخير التلقائية.",
+        highlights: [
+          "كتبت وثيقة المتطلبات (93 متطلباً وظيفياً وقواعد العمل)",
+          "صممت نماذج UML والهوية البصرية وكل الشاشات",
+          "بنيته بالتطوير المدعوم بالذكاء الاصطناعي (Claude Code)، مع حماية الصفوف في Supabase و287 اختباراً آلياً",
+        ],
+        stack: ["Next.js", "TypeScript", "Tailwind CSS", "Supabase", "PostgreSQL", "PWA", "Vitest"],
+        image: "/projects/zimam.jpg",
+        link: "",
+      },
       {
         name: "AccrediTrack",
         tag: "مشروع التدريب التعاوني · 2026",
